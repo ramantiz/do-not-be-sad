@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Diana 💜</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Welcome Screen -->
+  <div id="welcome-screen" class="welcome-screen">
+    <h1>Are you Diana? 🐱</h1>
+    <div class="welcome-buttons">
+      <button onclick="enterSite()">Yes 💜</button>
+      <button onclick="notDiana()">No 🙈</button>
+    </div>
+  </div>
+
+  <!-- Main Site -->
+  <div id="main-site" class="hidden">
+    <header>
+      <h1>For Diana 💜</h1>
+      <p class="subtitle">Don’t be sad - here’s some magic just for you ✨</p>
+    </header>
+
+    <main>
+      <section class="kitty-section">
+        <div class="kitty-box">
+          <img id="kitty-img" src="https://www.shutterstock.com/image-photo/beautiful-wonderful-cute-kitten-wallpaper-600nw-2435308283.jpg" alt="Cute Kitty">
+        </div>
+        <div class="buttons">
+          <button onclick="purr()">🐾 Hear Purr</button>
+          <button onclick="newKitty()">✨ New Kitty</button>
+          <button onclick="toggleChat()">💬 Chat with Cat</button>
+          <button onclick="toggleSong()">🎵 Personal from Ramo</button>
+        </div>
+        <audio id="purr-sound" src="Cat-purr(chosic.com).mp3"></audio>
+        <audio id="ramo-song" src="grr.mp3"></audio>
+      </section>
+
+      <section class="message-section">
+        <h2>Special Message</h2>
+        <p class="msg">
+          To the best designer and future ML engineer ever 💜<br>
+          Always remember: you’re amazing, and even burgers and kitties know it 🐾🍔
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made with ❤️ just for you</p>
+    </footer>
+
+    <!-- Chat Popup -->
+    <div id="chat-popup" class="chat-popup">
+      <div class="chat-header">
+        <span>🐱 Kitty Chat</span>
+        <button onclick="toggleChat()">✖</button>
+      </div>
+      <div id="chat-messages" class="chat-messages"></div>
+      <div class="chat-input">
+        <input type="text" id="chatText" placeholder="Say something...">
+        <button onclick="sendMessage()">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Not Diana Screen -->
+  <div id="not-diana" class="hidden not-diana">
+    <h1>Sorry 🙃</h1>
+    <p>This page is only for Diana 💜</p>
+    <p>Bye 👋</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
